@@ -1,0 +1,107 @@
+/* src/App.module.css */
+
+.container {
+  min-height: 100vh;
+  padding: 40px 24px 120px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* --- Loader (Cyberpunk Edition) --- */
+.loaderContainer {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+}
+
+.loader {
+  width: 60px;
+  height: 60px;
+  border: 3px solid var(--surface);
+  border-top: 3px solid var(--primary);
+  border-radius: 50%;
+  animation: spinner 0.8s linear infinite;
+  box-shadow: 0 0 20px var(--primary-glow);
+}
+
+.loadingText {
+  margin-top: 24px;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: var(--primary);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+@keyframes spinner {
+  to { transform: rotate(360deg); }
+}
+
+/* --- Header / Topbar --- */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 64px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: #fff;
+}
+
+.title span {
+  color: var(--primary);
+  text-shadow: 0 0 15px var(--primary-glow);
+}
+
+/* --- Banner (Noir Style) --- */
+.banner {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 48px;
+  border-left: 4px solid var(--primary);
+}
+
+.bannerIcon { font-size: 24px; }
+.bannerText { font-size: 14px; color: var(--text-main); }
+.bannerText strong { color: var(--primary); }
+
+/* --- Layout Grid --- */
+.cardsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  margin-bottom: 48px;
+}
+
+@media (min-width: 1024px) {
+  .cardsGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.footer {
+  text-align: center;
+  margin-top: 80px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-ghost);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}

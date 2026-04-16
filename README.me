@@ -1,0 +1,110 @@
+# 📊 Tax Loss Harvesting Tool (React)
+
+🌐 **Live Demo:** https://endearing-twilight-54a311.netlify.app/
+
+A modern and responsive **Tax Loss Harvesting Dashboard** that helps users optimize their crypto portfolio by simulating tax-saving strategies in real-time.
+
+---
+
+## 🚀 Features
+
+* 📈 Pre-Harvesting Capital Gains overview
+* 🔄 Dynamic Post-Harvesting simulation
+* 📋 Interactive holdings table
+* ✅ Multi-select + Select All functionality
+* 📱 Fully responsive UI
+* 💰 Real-time tax saving insights
+
+---
+
+## 🖼️ Screenshots
+
+### 🔹 Capital Gains Dashboard (Pre vs Post Harvest)
+
+![Dashboard](./screenshots/dashboard.png)
+
+### 🔹 Holdings Table (Asset Selection)
+
+![Holdings Table](./screenshots/holdings.png)
+
+---
+
+## ⚙️ Setup Instructions
+
+```bash
+# Clone the repository
+git clone https://github.com/your-username/tax-loss-harvesting.git
+
+# Navigate into the project
+cd tax-loss-harvesting
+
+# Install dependencies
+npm install
+
+# Start development server
+npm start
+```
+
+App runs on 👉 http://localhost:3000
+
+---
+
+## 🔌 API Mocking
+
+* Implemented using `mockApi.js`
+* Simulates:
+
+  * Holdings API
+  * Capital Gains API
+* Data handled using Promises
+
+---
+
+## 🧠 Assumptions
+
+* Entire holding is sold when selected
+* Gain logic:
+
+  * Positive → profits
+  * Negative → losses
+* No partial selling implemented
+* Duplicate assets treated independently
+* Floating precision simplified
+
+---
+
+## 🏗️ Architecture
+
+```
+App
+ └── HoldingsPanel (Main State)
+      ├── GainsCard
+      ├── HoldingsTable / MobileHoldingsList
+      └── StickyBar
+```
+
+---
+
+## 🛠️ Tech Stack
+
+* React.js
+* JavaScript (ES6)
+* CSS Modules
+* Mock APIs
+
+---
+
+## 📌 Future Improvements
+
+* Backend integration
+* Partial asset selling
+* Better precision handling
+* Sorting & filtering
+* Performance optimization
+
+---
+
+## 👨‍💻 Author
+
+**Prinsu Kumar**
+B.Tech CSE (AI & ML)

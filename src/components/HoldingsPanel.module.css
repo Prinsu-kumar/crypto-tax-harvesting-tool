@@ -1,0 +1,112 @@
+/* src/components/HoldingsPanel.module.css */
+
+.panel {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* --- Header --- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 0 4px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--dark);
+  margin-bottom: 4px;
+}
+
+.meta {
+  font-size: 14px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* --- Controls --- */
+.clearBtn {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--error);
+  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  background: var(--error-light);
+  border: 1px solid transparent;
+}
+
+.clearBtn:hover {
+  background: hsl(0, 72%, 94%);
+  border-color: hsl(0, 72%, 90%);
+}
+
+/* --- Visual States --- */
+.desktopOnly { display: none; }
+.mobileOnly  { display: block; }
+
+@media (min-width: 1024px) {
+  .desktopOnly { display: block; }
+  .mobileOnly  { display: none; }
+}
+
+/* --- Footer --- */
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 0 4px;
+}
+
+.hint {
+  font-size: 13px;
+  color: var(--text-muted);
+  font-style: italic;
+  opacity: 0.8;
+}
+
+.legend {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.dotGreen { background-color: var(--success); }
+.dotRed   { background-color: var(--error); }
+
+.legendSelected {
+  color: var(--primary);
+  background: var(--primary-light);
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--primary-border);
+}
+
+@media (min-width: 768px) {
+  .footer {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
